@@ -40,6 +40,7 @@ Browse all 295 tools: [All calculators](https://calcnest.top/all-calculators/)
 Each guide includes an explanation and a downloadable CSV:
 
 - [Mortgage payment tables](https://calcnest.top/data/mortgage-payments/)
+- [Loan payment tables](https://calcnest.top/data/loan-payment-tables/)
 - [Auto loan payment tables](https://calcnest.top/data/auto-loan-payments/)
 - [Credit card payoff tables](https://calcnest.top/data/credit-card-payoff-tables/)
 - [Compound interest tables](https://calcnest.top/data/compound-interest-tables/)
